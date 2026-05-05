@@ -1,0 +1,40 @@
+/* page layout */
+body {
+  background-color: #1a1a2e;
+  color: #eaeaea;
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px;
+  margin: 0;
+}
+
+/* board sizing — chessboard.js uses this div's width to scale itself */
+#board-container {
+  width: 480px;
+}
+
+#board {
+  width: 100%;
+}
+
+/* eval display */
+#eval-container {
+  margin-top: 20px;
+  text-align: center;
+  font-size: 1.1rem;
+  background-color: #16213e;
+  padding: 12px 24px;
+  border-radius: 8px;
+}
+
+#best-move {
+  margin: 4px 0;
+  color: #a8d8ea;
+}
+
+#eval-score {
+  margin: 4px 0;
+  color: #a8ff78;
+}

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chess Board</title>
+
+  <!-- chessboard.js styles -->
+  <link rel="stylesheet" href="https://unpkg.com/@chrisoakman/chessboardjs@1.0.0/dist/chessboard-1.0.0.min.css">
+  <!-- your styles -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- board renders inside this div, chessboard.js targets it by id -->
+  <div id="board-container">
+    <div id="board"></div>
+  </div>
+
+  <!-- evaluation display -->
+  <div id="eval-container">
+    <p id="best-move">Best Move: --</p>
+    <p id="eval-score">Eval: --</p>
+  </div>
+
+  <!-- dependencies first, then your code -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://unpkg.com/@chrisoakman/chessboardjs@1.0.0/dist/chessboard-1.0.0.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/chess.js/0.10.3/chess.min.js"></script>
+  <script src="js/board.js"></script>
+
+</body>
+</html>
